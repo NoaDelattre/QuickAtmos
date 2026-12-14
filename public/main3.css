@@ -1,0 +1,9 @@
+h1{
+    font-family: sans-serif;
+}
+#header{
+background-color: red;
+}
+p,h1{
+    color: aliceblue;
+}

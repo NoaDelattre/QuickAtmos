@@ -4,6 +4,7 @@ console.log("Début du server server.js");
 const express= require('express');
 const app= express();
 const port= 3548;
+const { SerialPort } = require('serialport')
 
 // chargement de page static
 app.use(express.static('public'));
@@ -27,3 +28,4 @@ app.get('/CONNECTION',(req, res) => {
 app.listen(port, () => {
     console.log(`Mon serveur est sur le port ${port}`);
 });
+
